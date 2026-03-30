@@ -1,0 +1,18 @@
+{
+    "queueCount": 8,
+    "serviceLevel": 78.5,
+    "abandonRate": 15.0,
+    "rawResponseTimes": [3, 7, 9, 10, 12, 18, 19, 21, 25, 30, 35, 8, 15, 22, 5],
+    "operators": [
+      { "id": "OP001", "name": "田中", "status": "talking", "startTime": "2026-03-22T23:00:00Z" },
+      { "id": "OP002", "name": "佐藤", "status": "waiting", "startTime": "2026-03-22T23:20:00Z" },
+      { "id": "OP003", "name": "鈴木", "status": "wrapping", "startTime": "2026-03-22T23:15:00Z" },
+      { "id": "OP004", "name": "高橋", "status": "away", "startTime": "2026-03-22T22:30:00Z" },
+      { "id": "OP005", "name": "伊藤", "status": "talking", "startTime": "2026-03-22T23:05:00Z" }
+    ],
+    "history": [
+      { "time": "22:00", "calls": 30, "completed": 28 },
+      { "time": "22:30", "calls": 45, "completed": 40 },
+      { "time": "23:00", "calls": 60, "completed": 52 }
+    ]
+  }
